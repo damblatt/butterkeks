@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import {HamburgerMenuComponent} from '../hamburger-menu/hamburger-menu.component';
+import {NavMenuComponent} from '../nav-menu/nav-menu.component';
 
 @Component({
   selector: 'app-header',
   imports: [
-    HamburgerMenuComponent
+    NavMenuComponent
   ],
   templateUrl: './header.component.html',
   styleUrl: './header.component.css'

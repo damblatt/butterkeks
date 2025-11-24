@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { HamburgerMenuComponent } from './hamburger-menu.component';
+import { NavMenuComponent } from './nav-menu.component';
 
-describe('HamburgerMenuComponent', () => {
-  let component: HamburgerMenuComponent;
-  let fixture: ComponentFixture<HamburgerMenuComponent>;
+describe('NavMenuComponent', () => {
+  let component: NavMenuComponent;
+  let fixture: ComponentFixture<NavMenuComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [HamburgerMenuComponent]
+      imports: [NavMenuComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(HamburgerMenuComponent);
+    fixture = TestBed.createComponent(NavMenuComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
