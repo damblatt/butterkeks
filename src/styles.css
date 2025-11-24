@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-light-beige: #f5f0e6;
+  --color-primary-dark-beige: #e0d3b7;
+  --color-primary-dark-brown: #3c3830;
+  --color-primary-green: #009175;
+  --color-primary-orange: #fd8d58;
+}
+
+body {
+  background-color: var(--color-primary-light-beige);
+  color: var(--color-primary-dark-brown);
+  padding: 0 10%;
+}
+
+/*
+#f5f0e6 beige
+#3c3830 brown
+#009175 green
+#e0d3b7 darker beige
+#fd8d58 orange
+*/
