@@ -1,0 +1,4 @@
+a {
+  text-decoration: underline var(--color-primary-green) 2px;
+  text-underline-offset: 3px;
+}

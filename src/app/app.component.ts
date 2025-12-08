@@ -7,10 +7,11 @@ import {AboutSectionComponent} from './components/sections/about-section/about-s
 import {ContactSectionComponent} from './components/sections/contact-section/contact-section.component';
 import {SectionComponent} from './components/section/section.component';
 import {NgComponentOutlet} from '@angular/common';
+import {FooterComponent} from './footer/footer.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterModule, HeaderComponent, SectionComponent, NgComponentOutlet],
+  imports: [RouterModule, HeaderComponent, SectionComponent, NgComponentOutlet, FooterComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
