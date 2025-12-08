@@ -4,14 +4,19 @@
   --color-primary-light-beige: #f5f0e6;
   --color-primary-dark-beige: #e0d3b7;
   --color-primary-dark-brown: #3c3830;
+  --color-primary-dark-brown-80: rgba(69, 64, 56, 0.80);
   --color-primary-green: #009175;
+  --color-primary-green-80: rgba(0, 145, 117, 0.8);
   --color-primary-orange: #fd8d58;
 }
 
 body {
   background-color: var(--color-primary-light-beige);
   color: var(--color-primary-dark-brown);
-  padding: 0 10%;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 /*

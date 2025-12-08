@@ -1,0 +1,15 @@
+<nav class="justify-end top-10 right-[10%]">
+  <div class="flex flex-row">
+    <ul class="text-right mr-3">
+      @for (section of sections; track section) {
+        <li>
+          <button (click)="scrollToSection(section.component.name)" class="cursor-pointer text-lg
+          hover:underline hover:pr-0.5 decoration-primary-green decoration-2 underline-offset-4">
+            {{ section.navTitle }}
+          </button>
+        </li>
+      }
+    </ul>
+    <div class="border-l-primary-orange border-l-10 h-20"></div>
+  </div>
+</nav>
