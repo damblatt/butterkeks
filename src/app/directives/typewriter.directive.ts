@@ -1,5 +1,6 @@
 import {AfterViewInit, Directive, ElementRef, OnDestroy, inject, input} from '@angular/core';
 import {TypewriterQueueService} from '../typewriter-queue.service';
+import {environment} from '../../environments/environment';
 
 @Directive({
   selector: '[appTypewriter]',
@@ -15,7 +16,7 @@ export class TypewriterDirective implements AfterViewInit, OnDestroy {
 
   ngAfterViewInit(): void {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduceMotion) {
+    if (reduceMotion || !environment.typewriter) {
       this.el.nativeElement.classList.add('tw-active');
       return;
     }

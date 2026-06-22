@@ -2,7 +2,7 @@
 <div class="px-[10%] pt-40">
   <div class="flex flex-col gap-6">
     @for (section of pageSections; track section) {
-      <app-section [title]="section.name" [sectionId]="section.component.name">
+      <app-section [title]="section.title" [sectionId]="section.component.name">
         <ng-container *ngComponentOutlet="section.component"></ng-container>
       </app-section>
     }
