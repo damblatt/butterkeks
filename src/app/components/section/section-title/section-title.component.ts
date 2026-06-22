@@ -1,9 +1,10 @@
 import {Component, computed, inject, input} from '@angular/core';
 import {HelperService} from '../../../helper.service';
+import {TypewriterDirective} from '../../../directives/typewriter.directive';
 
 @Component({
   selector: 'app-section-title',
-  imports: [],
+  imports: [TypewriterDirective],
   templateUrl: './section-title.component.html',
   styleUrl: './section-title.component.css',
 })
